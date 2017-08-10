@@ -1,0 +1,2 @@
+Welcome to the Metagold wiki!
+Metagold was created by an anonymous brilliant young programmer as a safer alternative to bitcoin and etherum as a result of key dark web sites being attacked by law enforcement. It is believed to be the next fastest growing cryptocurrency. There is still much not known about its origins but it is the future of currency.
